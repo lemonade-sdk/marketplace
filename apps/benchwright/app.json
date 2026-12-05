@@ -1,0 +1,13 @@
+{
+  "id": "benchwright",
+  "name": "Benchwright",
+  "description": "Describe a gadget in Lemonade's chat and get a buildable design on your own models: real in-stock parts with prices, CAD, wiring, firmware and a build book",
+  "category": [
+    "specialized-tool"
+  ],
+  "date_added": "2026-12-04",
+  "links": {
+    "app": "https://github.com/ungabungamd-pixel/benchwright",
+    "guide": "https://github.com/ungabungamd-pixel/benchwright/blob/main/docs/lemonade-app.md"
+  }
+}
