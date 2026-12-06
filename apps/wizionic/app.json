@@ -1,0 +1,11 @@
+{
+  "id": "wizionic",
+  "name": "Wizionic",
+  "description": "Private local AI workspace with Home Assistant control, P2P sync, and first-class Lemonade chat, image, speech, and multimodal models.",
+  "category": ["chat", "productivity", "agent"],
+  "date_added": "2026-12-06",
+  "links": {
+    "app": "https://github.com/Wizionic/wizionic",
+    "guide": "https://lemonade-server.ai/docs/integrations/wizionic/"
+  }
+}
