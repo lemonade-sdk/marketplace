@@ -1,0 +1,11 @@
+{
+  "id": "agentone",
+  "name": "AgentOne",
+  "description": "Open-source desktop AI agent with MCP, file, shell and computer-use tools that runs on local Lemonade models",
+  "category": ["agent"],
+  "date_added": "2026-12-14",
+  "links": {
+    "app": "https://www.agent-one.dev",
+    "guide": "https://docs.agent-one.dev/docs/models/local-models#lemonade"
+  }
+}
