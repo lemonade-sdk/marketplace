@@ -1,0 +1,11 @@
+{
+  "id": "url-date-slash-restore",
+  "name": "URL Date Slash Restore",
+  "description": "Proxy in front of Lemonade that puts back URLs the model copied with the date path rewritten (/2025/11/19/ as /2025-11-19/), in replies and tool calls",
+  "category": ["infrastructure"],
+  "date_added": "2026-12-18",
+  "links": {
+    "app": "https://github.com/Harry-2546/url-date-slash-restore",
+    "guide": "https://github.com/Harry-2546/url-date-slash-restore#proxy"
+  }
+}
