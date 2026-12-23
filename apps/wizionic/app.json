@@ -1,11 +1,12 @@
 {
   "id": "wizionic",
   "name": "Wizionic",
-  "description": "Private local AI workspace with Home Assistant control, P2P sync, and first-class Lemonade chat, image, speech, and multimodal models.",
-  "category": ["chat", "productivity", "agent"],
+  "description": "Wizionic (pronounced Wiz-eye-onic) is an open-source AI workspace with encrypted local P2P sync of user data, Home Assistant integration, and Lemonade integration for chat, speech, music, sound FX, image, video and 3D.",
+  "category": ["chat", "creative", "productivity", "agent"],
   "date_added": "2026-12-06",
   "links": {
     "app": "https://github.com/Wizionic/wizionic",
-    "guide": "https://lemonade-server.ai/docs/integrations/wizionic/"
+    "guide": "https://lemonade-server.ai/docs/integrations/wizionic/",
+    "video": "https://www.youtube.com/watch?v=WQUjeN5s8UA"
   }
 }
