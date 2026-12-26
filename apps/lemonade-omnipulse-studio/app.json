@@ -1,0 +1,12 @@
+{
+  "id": "lemonade-omnipulse-studio",
+  "name": "Lemonade OmniPulse Studio",
+  "description": "Local AI workbench, 8-slot parallel arena, live x_lemonade_context KV-cache hit profiler, reasoning_effort benchmarker, Hunyuan3D OBJ viewer, and native MCP gateway for AMD Lemonade Server.",
+  "category": ["specialized-tool", "agent", "infrastructure"],
+  "date_added": "2026-12-26",
+  "links": {
+    "app": "https://github.com/zuhalsicim/lemonade-omnipulse-studio",
+    "guide": "https://dev.to/zuhalsicim/unlocking-amd-lemonade-v2026520-427-toks-8-slot-parallel-arena-987-kv-cache-reuse-on-radeon-1b2f",
+    "video": "https://github.com/zuhalsicim/lemonade-omnipulse-studio/releases/tag/v1.0.0"
+  }
+}
